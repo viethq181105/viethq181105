@@ -4,7 +4,7 @@
 
 I'm a Software Engineering student at FPT University, interested in building backend applications with Java and Spring Boot.
 
-I enjoy learning new technologies, solving problems, and turning ideas into practical applications.
+I enjoy exploring new technologies, solving problems, and turning ideas into practical applications.
 
 ## Tech Stack
 
@@ -19,12 +19,14 @@ I enjoy learning new technologies, solving problems, and turning ideas into prac
 
 [Repository](https://github.com/tuanhung1710/VietFreshHub)
 
-An online fruit shopping platform built with Spring Boot and SQL Server.
+An online fruit shopping platform developed using Spring Boot and SQL Server.
 
-**My contributions:**
+**My Contributions:**
 - Implemented coupon and loyalty-related features.
 - Contributed to subscription and review workflows.
 - Worked on seller dashboard and admin reporting features.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA, SQL Server.
 
 ### 2. RMS — Recruitment Management System
 
@@ -32,23 +34,27 @@ An online fruit shopping platform built with Spring Boot and SQL Server.
 
 A recruitment management system developed as a group project.
 
-**My contributions:**
+**My Contributions:**
 - Implemented HR job management workflows.
 - Developed job creation, editing, searching, and filtering.
-- Handled job status and automatic job expiry.
+- Handled job status management and automatic job expiration.
 - Implemented applicant-tracking views.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA, SQL Server.
 
 ### 3. Car Rental Management System
 
 [Repository](https://github.com/viethq181105/Car-Rental-Management-System)
 
-A web-based car rental management application developed using Java 21, Spring Boot, Spring Security, Thymeleaf, and SQL Server.
+A web-based car rental management application built with Java 21 and Spring Boot.
 
-**Key features:**
+**Key Features:**
 - Car and producer management.
 - Customer and rental record management.
 - Rental requests and rental history.
 - Rental reports and review management.
+
+**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Thymeleaf, SQL Server.
 
 ## Currently Learning
 
@@ -60,4 +66,4 @@ A web-based car rental management application developed using Java 21, Spring Bo
 
 - **Email:** hoafngviet@gmail.com
 - **GitHub:** [@viethq181105](https://github.com/viethq181105)
-- **CV:** [View My CV](LINK_TO_YOUR_CV)
+- **CV:** [View My CV](YOUR_CV_LINK)
