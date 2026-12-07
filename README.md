@@ -58,4 +58,6 @@ A web-based car rental management application developed using Java 21, Spring Bo
 
 ## Contact
 
-- GitHub: [@viethq181105](https://github.com/viethq181105)
+- **Email:** hoafngviet@gmail.com
+- **GitHub:** [@viethq181105](https://github.com/viethq181105)
+- **CV:** [View My CV](LINK_TO_YOUR_CV)
