@@ -68,4 +68,4 @@ A web-based car rental management application developed as part of HSF302 course
 
 - **Email:** hoafngviet@gmail.com
 - **GitHub:** [@viethq181105](https://github.com/viethq181105)
-- **CV:** [View My CV (PDF)](https://drive.google.com/file/d/1zn15t14G7DvUcZOTAosHX89srR67BMw2/view?usp=sharing)
+- **CV:** [View My CV (PDF)](https://drive.google.com/file/d/1iEiUKR4s5ka92pmFuX-S8FOU4fIHjpW2/view?usp=sharing)
